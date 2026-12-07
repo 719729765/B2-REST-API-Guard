@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="assets/cover.png" alt="B2 REST API Guard v3.0.0" width="100%">
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/97bc51a6-7c6b-4dca-bb2e-d9abbd180914" />
 
   # B2 REST API Guard
 
